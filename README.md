@@ -5,7 +5,7 @@
 
 ## 2. 技術スタック
 - **言語**: Java 21
-- **フレームワーク**: Spring Boot 3.x (最新版)
+- **フレームワーク**: Spring Boot 4.1
 - **ビルドツール**: Maven
 - **データベース**: H2 Database (組み込み)
 - **ビュー**: Thymeleaf
